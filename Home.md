@@ -1,0 +1,1 @@
+In der Main Methode sind einige Testbefehle zum testen die bei Bedarf auskommentiert werden können.
